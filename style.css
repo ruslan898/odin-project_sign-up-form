@@ -1,0 +1,138 @@
+@font-face {
+  font-family: 'Norse Bold';
+  src: url('./fonts/Norse-Bold.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  background-color: #000;
+}
+.sign-up-section {
+  max-width: 1340px;
+  background-color: #fff;
+  height: 100vh;
+  margin: 0 auto;
+  display: flex;
+}
+.sign-up-section__photo {
+  width: 37%;
+  height: 100%;
+  background: url(./img/delfina-iacub-lZw4uK0hmak-unsplash.jpg) center center / cover no-repeat;
+  object-fit: cover;
+  padding: 220px 0 10px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.logo {
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0;
+}
+.logo img {
+  max-width: 90px;
+  max-height: 120px;
+}
+.logo-text {
+  font-family: 'Norse Bold', sans-serif;
+  font-size: 70px;
+  color: #fff;
+}
+.photo-author, .photo-author a {
+  color: #f5f0f0;
+  text-align: center;
+  font-size: 14px;
+}
+.sign-up-section__form {
+  width: 63%;
+  height: 100%;
+}
+.description-block {
+  padding: 150px 50px 20px 50px;
+}
+.description {
+  font-size: 22px;
+  max-width: 55ch;
+}
+.description span {
+  display: block;
+  font-size: 22px;
+  margin-top: 20px;
+}
+span.italic {
+  display: inline;
+  font-style: italic;
+}
+.call-to-action {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+.form {
+  width: 100%;
+  margin-top: 60px;
+  padding: 30px 50px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+  margin-bottom: 50px;
+}
+.form-inner {
+  max-width: 70%;
+}
+.form label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #6d6262;
+}
+.form input {
+  padding: 0.5em;
+  border: 1px solid #E5E7EB;
+  border-radius: 3px;
+  font-size: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  transition: box-shadow .18s ease, border-color .18s ease;
+  outline: none;
+}
+.form input:invalid {
+  border: 1px solid red;
+}
+.form input:focus {
+  border: 1px solid blue;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+.name-block, .contact-block, .password-block {
+  display: flex;
+  justify-content: space-between;
+}
+.contact-block, .password-block {
+  margin-top: 20px;
+}
+form button {
+  margin-left: 50px;
+  background-color: #5a6e48;
+  padding: 0.8em 2em;
+  color: #fff;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.log-in {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 50px;
+  padding-left: 50px;
+}
+.log-in a {
+  text-decoration: none;
+  color: #897878;
+}

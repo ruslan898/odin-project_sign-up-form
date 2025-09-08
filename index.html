@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="sign-up-section">
+      <div class="sign-up-section__photo">
+        <div class="logo">
+          <img src="img/odin-lined.png" alt="logo-icon">
+          <div class="logo-text">ODIN</div>
+        </div>
+        <div class="photo-author">
+          Photo by <a href="https://unsplash.com/@delfinaiacub?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Delfina Iacub</a> on <a href="https://unsplash.com/photos/white-cherry-blossom-in-close-up-photography-lZw4uK0hmak?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+        </div>
+      </div>
+
+      <div class="sign-up-section__form">
+        <div class="description-block">
+          <h1 class="description">This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <span class="italic">now</span> to get started.
+          <span>You <span class="italic">know</span> you want to</span>
+        </div>
+        </h1>
+        <form action="#" method="post">
+          <div class="form">
+              <h2 class="call-to-action">Let's do this!</h2>
+              <div class="form-inner">
+                <div class="name-block">
+                  <div>
+                    <label for="first-name">FIRST NAME</label>
+                    <input type="text" name="first-name" id="first-name" required minlength="2" maxlength="20">
+                  </div>
+                  <div>
+                    <label for="last-name">LAST NAME</label>
+                    <input type="text" name="last-name" id="last-name" required minlength="2" maxlength="20">
+                  </div>
+                </div>
+                <div class="contact-block">
+                  <div>
+                    <label for="email">EMAIL</label>
+                    <input type="email" name="email" id="email" required minlength="2" maxlength="20">
+                  </div>
+                  <div>
+                    <label for="phone">PHONE NUMBER</label>
+                    <input type="num" name="phone" id="phone" required min="7" max="20">
+                  </div>
+                </div>
+                <div class="password-block">
+                  <div>
+                    <label for="password">PASSWORD</label>
+                    <input type="password" name="password" id="password" required minlength="8">
+                  </div>
+                  <div>
+                    <label for="confirm-password">CONFIRM PASSWORD</label>
+                    <input type="password" name="confirm-password" id="confirm-password" required minlength="8">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button type="submit" class="btn">Create Account</button>
+        </form>
+        <div class="log-in">
+          Already have an account? <a href="#">Log in</a>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
